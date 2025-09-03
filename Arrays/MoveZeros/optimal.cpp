@@ -25,3 +25,5 @@ int main()
     cout << x << " ";
   return 0;
 }
+// time complexity is O(n)
+// space complexity is O(1)
